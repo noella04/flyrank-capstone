@@ -1,0 +1,133 @@
+.settings-page {
+  display: grid;
+  min-height: 100vh;
+  place-items: start center;
+  padding: 48px 20px;
+  box-sizing: border-box;
+}
+
+.settings-card {
+  width: min(100%, 560px);
+  padding: 32px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg);
+  box-shadow: var(--shadow);
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.settings-card h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  letter-spacing: -0.5px;
+}
+
+.settings-intro {
+  margin-bottom: 28px;
+}
+
+.settings-form {
+  display: grid;
+  gap: 20px;
+}
+
+.form-field {
+  display: grid;
+  gap: 7px;
+}
+
+.form-field label,
+.checkbox-field label {
+  color: var(--text-h);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.form-field input,
+.form-field textarea,
+.form-field select {
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 11px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text-h);
+  background: var(--bg);
+  font: inherit;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.form-field textarea {
+  min-height: 104px;
+  resize: vertical;
+}
+
+.form-field input:focus-visible,
+.form-field textarea:focus-visible,
+.form-field select:focus-visible,
+.checkbox-field input:focus-visible,
+.settings-form button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.form-field [aria-invalid='true'] {
+  border-color: #b42318;
+}
+
+.field-error {
+  color: #b42318;
+  font-size: 14px;
+}
+
+.bio-counter {
+  justify-self: end;
+  font-size: 14px;
+}
+
+.bio-counter-error {
+  color: #b42318;
+  font-weight: 600;
+}
+
+.checkbox-field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.checkbox-field input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.settings-form button {
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 6px;
+  color: #fff;
+  background: var(--accent);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.save-message {
+  color: #16794a;
+  font-weight: 600;
+}
+
+@media (max-width: 520px) {
+  .settings-page {
+    padding: 20px 12px;
+  }
+
+  .settings-card {
+    padding: 24px 18px;
+  }
+}
